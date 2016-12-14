@@ -9,6 +9,7 @@
 ##DHCP with router
 
 Upsides: 
+
    * Best range of connectivity because of better wireless networking card on average
    * Everyone is already familiar with how it works 
    * Can get Dynamic DNS zone for naming things from the router
@@ -16,16 +17,19 @@ Upsides:
    * Less services to run on compute unit
 
 Downsides:
+
    * One more piece of hardware to maintain
    
 ##DHCP with laptop
 
 Upsides:
+
    * Fewer pieces of hardware
    * Everyone is already familiar with how it works 
    * Can get Dynamic DNS zone for naming things
 
 Downsides:
+
     * Fewer resources on compute unit
     * More chances to mess up configuration of services
     * Harder to deploy backup nodes
@@ -33,9 +37,11 @@ Downsides:
 ## Stateless address autoconfiguration
 
 Upsides:
+
     * Easy to setup
 
 Downsides:
+
     * IPv6 only
     * No Dynamic DNS
     * No Static DNS unless a device on the network is a DNS server
@@ -43,9 +49,11 @@ Downsides:
 ## Olsrd
 
 Upsides:
+
     * Automatically configures devices
    
 Downsides:
+
     * Every Device has to run olsrd
     * No Dynamic DNS
     * No Static DNS unless a device on the network is a DNS server
@@ -53,9 +61,11 @@ Downsides:
 ## Manual
 
 Upsides:
+
     * Least amount of software needed
 
 Downsides:
+
     * Error prone
     * No Dynamic DNS
     * No Static DNS unless a device on the network is a DNS server
