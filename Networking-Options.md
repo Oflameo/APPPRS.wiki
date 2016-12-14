@@ -43,12 +43,12 @@ Downsides:
 ## Olsrd
 
 Upsides:
-    * Automatically configures devices
+   * Automatically configures devices
    
 Downsides:
-    * Every Device has to run olsrd
-    * No Dynamic DNS
-    * No Static DNS unless a device on the network is a DNS server
+   * Every Device has to run olsrd
+   * No Dynamic DNS
+   * No Static DNS unless a device on the network is a DNS server
 
 ## Manual
 
