@@ -1,0 +1,1 @@
+http://www.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote
