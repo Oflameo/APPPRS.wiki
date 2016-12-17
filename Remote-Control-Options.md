@@ -6,6 +6,14 @@
 2. Remote Desktop with independent sessions
 3. Remote Desktop with shared session
 
+## Remote Procedure Calls
+
+### Rvis
+
 http://www.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote
 
 http://answers.ros.org/question/104991/best-way-to-view-rviz-remotely/
+
+## Remote Desktop with independent sessions
+
+## Remote Desktop with shared session
