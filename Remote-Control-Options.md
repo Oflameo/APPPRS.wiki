@@ -10,12 +10,13 @@
 
 Upsides: 
 
-* best performance
-* most reproducibility
+* Best performance
+* Most reproducibility
+* Integratable with development environment
 
 Downsides:
 
-* more initial configuration 
+* More initial configuration 
 
 ### Rvis Remote
 
