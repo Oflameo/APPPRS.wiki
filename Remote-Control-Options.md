@@ -8,6 +8,15 @@
 
 ## Remote Procedure Calls
 
+Upsides: 
+
+* best performance
+* most reproducibility
+
+Downsides:
+
+* more initial configuration 
+
 ### Rvis Remote
 
 http://www.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote
