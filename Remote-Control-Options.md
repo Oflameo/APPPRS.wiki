@@ -26,6 +26,25 @@ http://answers.ros.org/question/104991/best-way-to-view-rviz-remotely/
 
 ## Remote Desktop with independent sessions
 
+Upsides:
+
+* Compatable with most desktop applications
+* Everyone has their own space to work with
+* Everyone can work at the same time
+
+Downsides:
+
+* Can't look at the same instance of the application
+* Can cause undefined behavior when accessing same resources
+
+### X Forwarding
+
+http://tldp.org/HOWTO/XDMCP-HOWTO/ssh.html
+
+### Remote Desktop Protocol
+
+http://www.xrdp.org/
+
 ## Remote Desktop with shared session
 
 Upsides: 
